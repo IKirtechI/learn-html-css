@@ -1,0 +1,19 @@
+p {
+    color: green;
+}
+span {
+    color: yellow;
+}
+.red {
+    color: red;
+}
+.blue {
+    color: blue;
+}
+td {
+    width: 50px;
+}
+.background-yellow {
+    background-color: rgb(134, 10, 0.68);
+    font-size: 2em ;
+}
